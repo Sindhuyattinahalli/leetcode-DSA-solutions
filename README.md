@@ -306,6 +306,89 @@ class Solution {
 }
 ```
 
+## [1480 - Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/)
+```DSA
+class Solution {
+    public int[] runningSum(int[] nums) 
+    {
+        int res[] = new int[nums.length];
+        res[0] = nums[0];
+        for(int i = 1; i < nums.length; i++)
+        {
+            res[i] = nums[i] + res[i-1];
+        }
+
+        return res;
+        
+    }
+
+}
+```
+
+## [1929 - Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/)
+```DSA
+class Solution {
+    public int[] getConcatenation(int[] nums) 
+    {
+        int res[] = new int[nums.length * 2];
+
+
+        for(int i = 0; i < nums.length; i++)
+        {
+            res[i] = nums[i] ;
+            res[nums.length+i] = nums[i];        
+        }
+
+        return res;
+        
+    }
+}
+```
+
+## [1431- Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/)
+```DSA
+class Solution {
+    public List<Boolean> kidsWithCandies(int[] candies, int extraCandies) 
+    {
+        List<Boolean> res = new ArrayList<>();
+        
+        int max = candies[0];
+        for(int j : candies)
+        {
+            if(j > max)
+            {
+                max = j;
+            }
+        }
+
+        for(int i = 0; i < candies.length; i++)
+        {
+            int total_candies = candies[i] + extraCandies;
+            if(total_candies >= max)
+            {
+                
+                res.add(true);
+
+
+            }
+
+            else
+            {
+                res.add(false);
+            }
+        }
+
+        return res;
+        
+    }
+}
+```
+
+
+
+
+
+
 
 
 
