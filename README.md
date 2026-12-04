@@ -143,6 +143,7 @@ class Solution {
                     mini = j;
                 }
             }
+
             int temp = heights[i];
             heights[i] = heights[mini];
             heights[mini] = temp;
