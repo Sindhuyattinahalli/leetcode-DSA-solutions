@@ -261,6 +261,54 @@ class Solution {
 }
 ```
 
+##  [1295-Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/)
+```DSA
+class Solution {
+    public int findNumbers(int[] nums) {
+        int res = 0;
+
+        for (int i = 0; i < nums.length; i++) {
+            int count = 0;
+            while (nums[i] > 0) {
+                int rem = nums[i] % 10;
+                count++;
+
+                nums[i] = nums[i] / 10;
+
+            }
+
+            if (count % 2 == 0) {
+                res++;
+            }
+
+        }
+
+        return res;
+
+    }
+}
+```
+
+##  [1920 - Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/)
+```DSA
+class Solution {
+    public int[] buildArray(int[] nums) 
+    {
+        int a[] = new int[nums.length];
+        for(int i = 0; i < nums.length; i++)
+        {
+            a[i] = nums[nums[i]];
+        }
+
+        return a;
+        
+    }
+}
+```
+
+
+
+
 # Arrays - Medium
 ## [53-Maximum SubArray](https://leetcode.com/problems/maximum-subarray/)
 ```DSA
