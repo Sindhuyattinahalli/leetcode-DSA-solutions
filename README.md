@@ -385,6 +385,91 @@ class Solution {
 }
 ```
 
+## [1431 - Kids With the Greatest Number OF Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/)
+```DSA
+class Solution {
+    public List<Boolean> kidsWithCandies(int[] candies, int extraCandies) 
+    {
+        List<Boolean> res = new ArrayList<>();
+        
+        int max = candies[0];
+        for(int j : candies)
+        {
+            if(j > max)
+            {
+                max = j;
+            }
+        }
+
+        for(int i = 0; i < candies.length; i++)
+        {
+            int total_candies = candies[i] + extraCandies;
+            if(total_candies >= max)
+            {
+                
+                res.add(true);
+
+
+            }
+
+            else
+            {
+                res.add(false);
+            }
+        }
+
+        return res;
+        
+    }
+}
+```
+
+## [136-Single Number](https://leetcode.com/problems/single-number/)
+
+```DSA
+class Solution {
+    public int singleNumber(int[] nums)
+    {
+
+        int xor =0;
+        for(int i = 0; i < nums.length; i++)
+        {
+            xor = xor ^ nums[i];
+        }
+        return xor;
+    }
+}
+```
+
+## [1351 --Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/)
+```DSA
+class Solution {
+    public int countNegatives(int[][] grid) 
+    {
+       int count = 1;
+       int res = 0;
+       for(int i = 0; i < grid.length; i++)
+       {
+        for(int j = 0; j < grid[i].length; j++)
+        {
+            if(grid[i][j] < 0)
+            {
+               res =  count++;
+            }
+            else
+            {
+                res = 0;
+            }
+        }
+       }
+
+       return res;
+        
+    }
+}
+```
+
+
 
 
 
